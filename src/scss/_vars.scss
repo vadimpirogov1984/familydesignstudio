@@ -1,0 +1,32 @@
+// если вы хотите использовать sass-переменные - удалите root
+// colors
+:root {
+  // base
+  //для body
+
+  --font-family: "Nunito", sans-serif;
+  --second-family: "Exo2", sans-serif;
+  --font-size: 17px;
+  --font-size-tab: 16px;
+  --font-size-mob: 14px;
+  --line-hight: 1.5;
+  --body-color: #373737;
+  --content-width: 1440px;
+  --container-offset: 15px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+  // colors
+  --blue: #369aff;
+  --white: #fff;
+  --black: #212121;
+  --text-color: #b6b6b6;
+
+  //offsets
+  --offset: 30px;
+
+  //Прочее
+  --transition: 0.3s ease;
+
+  //Accordion
+  --orange: #f90;
+}

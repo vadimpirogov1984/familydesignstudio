@@ -1,0 +1,392 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.page {
+  height: 100%;
+  font-family: var(--font-family, sans-serif);
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+.page__body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: var(--font-size);
+  line-height: var(--line-hight);
+  color: var(--body-color);
+  font-style: normal;
+
+  @include tablet {
+    font-size: var(--font-size-tab);
+  }
+  @include mobile {
+    font-size: var(--font-size-mob);
+  }
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+}
+
+p,
+ul,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+.site-container {
+  overflow: hidden;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.is-hidden {
+  display: none !important; /* stylelint-disable-line declaration-no-important */
+}
+
+button {
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+.btn {
+  line-height: normal;
+  font-style: normal;
+
+  display: inline-flex;
+  align-items: center;
+  transition:
+    background-color 0.3s ease-in-out,
+    color 0.3s ease-in-out;
+  outline: none;
+  overflow: hidden;
+
+  border: 1px solid #020c6b;
+  border-radius: 10px;
+  background: #020c6b;
+  text-transform: uppercase;
+  font-family: var(--second-family);
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 100%;
+  color: var(--white);
+  padding: 20px 130px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    transform: translateX(-100%);
+    animation: shine 16s infinite;
+    pointer-events: none;
+  }
+
+  @keyframes shine {
+    0% {
+      transform: translateX(-100%);
+    }
+    12.5% {
+      // 1 секунда движения (8с * 0.125 = 1с)
+      transform: translateX(100%);
+    }
+    100% {
+      // 7 секунд паузы
+      transform: translateX(100%);
+    }
+  }
+  @include small-tablet {
+    font-size: 14px;
+    padding: 13px 28px;
+  }
+  &:focus {
+    outline: none;
+  }
+  &:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 3px;
+  }
+  &:hover {
+    background-color: #ffffff;
+    color: #020c6b;
+  }
+  &:active {
+    color: #d8d7db;
+  }
+}
+
+.list-reset {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.input-reset {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  border-radius: 0;
+  background-color: #fff;
+
+  &::-webkit-search-decoration,
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-results-button,
+  &::-webkit-search-results-decoration {
+    display: none;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  width: 1px;
+  height: 1px;
+  clip: rect(0 0 0 0);
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 var(--container-offset);
+  max-width: var(--container-width);
+}
+
+.js-focus-visible :focus:not(.focus-visible) {
+  outline: none;
+}
+
+.centered {
+  text-align: center;
+}
+
+.dis-scroll {
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 100vh;
+  overscroll-behavior: none;
+}
+
+.page--ios .dis-scroll {
+  position: relative;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.burger {
+  @include burger;
+
+  display: none;
+
+  @include tablet {
+    display: block;
+  }
+}
+
+.section-offset {
+  padding: 140px 0 97px 0;
+  @include big-desktop {
+    padding: 70px 50px;
+  }
+  @include lap-top {
+    padding: 32px 0;
+  }
+}
+.section-title,
+.project-title,
+.work__content-title {
+  margin-bottom: 70px;
+  font-family: var(--font-family);
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.25;
+  @include tablet {
+    font-size: 42px;
+    margin-bottom: 20px;
+  }
+  @include small-tablet {
+    margin-bottom: 16px;
+    font-size: 32px;
+  }
+  @include mobile {
+    // font-size: 24px;
+  }
+}
+.section-title {
+  font-family: var(--second-family);
+  line-height: 1.25;
+}
+.block-title {
+  margin-bottom: 60px;
+  color: #333333;
+  font-family: var(--font-family);
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.2;
+  @include tablet {
+    margin-bottom: 25px;
+  }
+  @include small-tablet {
+    margin-bottom: 40px;
+    font-size: 28px;
+  }
+  @include mobile {
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+}
+.link {
+  font-family: var(--font-family);
+  color: #1a1a1a;
+  transition: color var(--transition);
+}
+.link:focus,
+.link:hover {
+  color: #5db7de;
+}
+
+.link:active {
+  color: #5db7de;
+}
+
+// Отступы
+.mb-60 {
+  margin-bottom: 60px;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.p-60 {
+  padding: 60px 0;
+}
+.p-40 {
+  padding: 40px 0;
+}
+
+// Адаптивные версии отступов
+
+@include big-desktop {
+  .mb-60 {
+    margin-bottom: 40px;
+  }
+  .mb-40 {
+    margin-bottom: 25px;
+  }
+  .p-60 {
+    padding: 40px 0;
+  }
+}
+@include tablet {
+  .mb-60 {
+    margin-bottom: 40px;
+  }
+  .mb-40 {
+    margin-bottom: 25px;
+  }
+  .p-60 {
+    padding: 40px 0;
+  }
+}
+
+@media (max-width: 577px) {
+  .mb-60 {
+    margin-bottom: 30px;
+  }
+  .mb-40 {
+    margin-bottom: 20px;
+  }
+  .p-60 {
+    padding: 30px 0;
+  }
+}
+
+.burger__line {
+  width: 100%;
+}
+.burger::after {
+  width: 100%;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr); /* 12 равных колонок */
+  gap: 20px; /* отступы между колонками */
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include mobile {
+    gap: 32px;
+  }
+}
+.icon {
+  display: block;
+  width: 33px;
+  height: 33px;
+  object-fit: cover;
+  transition: all var(--transition);
+  & path {
+    transition: all var(--transition);
+  }
+}
+.accordion__item.ac-header {
+  border: 1px solid transparent !important;
+}
+.accordion__item.is-active .ac-header {
+  border: 1px solid #ffffff !important;
+}
+.ac-panel {
+  transition: height 0.4s ease-in-out; /* скорость и плавность */
+}
+picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include mobile {
+    overflow: hidden;
+  }
+}

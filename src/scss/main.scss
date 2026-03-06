@@ -1,0 +1,16 @@
+// базовые подключения
+@import "vars";
+@import "mixins";
+@import "fonts";
+@import "settings";
+@import "vendor";
+
+// подключения компонентов страницы
+@import "./components/header";
+@import "./components/hero";
+@import "./components/main";
+@import "./components/sign-up-popup";
+@import "./components/thank-you";
+@import "./components/accordion";
+@import "./components/form";
+@import "./components/projects";

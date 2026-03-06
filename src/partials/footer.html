@@ -1,0 +1,163 @@
+<section id="contacts" class="contacts section-offset">
+  <div class="contacts__container container">
+    <div class="contacts__content grid">
+      <div class="contacts__content-col">
+        <h2 class="section-title contacts-title">Контакты</h2>
+        <span class="contacts-subtitle">Оставить техническое задание</span>
+        <div class="form-container">
+          <form
+            action="mail.php"
+            method="POST"
+            id="form2"
+            class="column-form__content form"
+          >
+            <label class="column-form__label">
+              <span class="visually-hidden">Имя*</span>
+              <input
+                type="text"
+                name="name"
+                placeholder="Имя*"
+                class="column-form__input"
+                required
+              />
+            </label>
+            <label class="column-form__label">
+              <span class="visually-hidden">Телефон</span>
+              <input
+                type="tel"
+                name="tel"
+                placeholder="+7(999)999-99-99*"
+                class="column-form__input tel"
+                required
+              />
+            </label>
+            <label class="column-form__label">
+              <span class="visually-hidden">E-mail</span>
+              <input
+                type="email"
+                name="email"
+                placeholder="e-mail"
+                class="column-form__input"
+              />
+            </label>
+            <label class="column-form__label">
+              <span class="visually-hidden">сообщение</span>
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Описание задания"
+                class="column-form__textarea"
+              ></textarea>
+            </label>
+            <div class="privacy-agreement">
+              <label class="privacy-checkbox">
+                <input
+                  type="checkbox"
+                  id="privacyAgreement"
+                  required=""
+                  class="privacy-input"
+                />
+                <span class="checkmark"></span>
+              </label>
+              <span class="privacy-text">
+                Я&nbsp;согласен с
+                <a
+                  href="privacy-policy.html"
+                  class="privacy-link"
+                  target="_blank"
+                  >политикой конфиденциальности</a
+                >
+              </span>
+            </div>
+            <input
+              type="hidden"
+              name="recaptchaResponse"
+              id="recaptchaResponse"
+              value="0cAFcWeA4jNjc8NEilQxQUvW-0DEDWTMwhbjGXbtpHe_FS1XxVubq6KLfngaV-FYoXsV7C5ThJbnMftMKJFiqWxb8qZYYemF7cy4DOhRDSIrUnYx7lNC2G1evxEOtBddReLPltKWY3kXfEK2kxvlhRv0K2z23sgWyIgX79MCWkRdnh2sXeN9AnvhNDqsHnpzjmJyALkyr_-KgEvtQYrwPeDw-NXdsF342BpW1sQqEWgyHlGhBCxrpENmOcb5SlJY0RYeVt58aX4rLLLV__u2fqt1RYo6_Ax9Zc1jtJ-0dXgyeYbE50YPPPQ1z-1UsjTOjtUeiU_01WVxCDDd2ZdX5j0Cst14WqPl7gXANOiPE8RPT9roDUb0P2D2AhyoDBlj6Ko3LUQ9IyZO1lbM3_7cCjTXP013cm48ABhz889wOmk6n6OmfPvnQeM_0A6eDlwKGT8u1yphbl1DMCaFAaNRPNOwBAeDcofKqYZy5dAy9iUfEi3huCoqxESAEx6mZxFPaDHl7-VYnlMdh6h8PKxV3Tiiu-umzgaGH5WA2JBGRArsQMF0OHMmNPQVQmtTyvGMeYhRaVCGNDitC0J5zhSTE1KGJgkvAtfIah9VDqJMTNKtvwzseewF8UzJWKtj6ACTD4uxH2b2fHeG_g06HJHgr02ivuDDoJh9ZRQLOoqE3i4pP73XjuCgSl14RFsrXCdEHh9cDLsLErLH-JETQynunkd0BhDVhEDLtzv5znpU0t38IkqIWUnqc1TR1S5ENJi3wX9ZcNsFOQo_0xhZKO4iRPsCQcLcPkzG80zsOfNZv0gxMiOqMoOUBtOaomSPPDZJLz24AP5qjzeO3zGcRpnwMdqvVtxXELcTur6dmsnP38IiL4vVwRIp8nSQuRmZEvzZStzT-IXJ2WTKDV9Z_v-GDFEv-3f2ixL1DCRpoQs6yYoikWbrcaU1wNOmFa0FkYCaG311d_DsUaeqmDujh84yH_GPBZhbUmmxc4ywpTND-a9iBWaAZxr-JSx5_N_BYHBW8xWcmhytZx9jyuMc4EldUiy3vHvyHLVCLfx-f-Ron7qOkqKs7rW7qpsZS6KgQv3u7sjf_BIMzPBhlgiAmPHQ0Hch8JGsykMG_1yCLYO1EYBnXphKWl__7g0ONwU2W9tp-8V0fOYm0yUi76LL48svWRFBjQXCEAUiBuGlRShNm5Nzz6y9OqQM9V7jYrSoYLzqcD0Put8q5oEAcEa7teG_XrFffVxuoWSuvEtPvn9OxgDBnkRL7IlITc1ieH_vueQzED-rfLmzaFoXmn99-MGzA4VHqlQZsFCIJs5d8oI3VbYFyj3n1mNHW7OUcqeA2KCNAWtkGOhlTz3Te097LSxALzZiOKuuDvBeV9HN5LwDLwDHlp_Y2prxx23p4wvEMDcsIrap59X4weVyj_mfQy8agu9hnNfy9PeVXMGzYsN7P5QJfht55AIUoLXV0DZK8JAoBYcCirlu4rry7nBI9iKZrqejvE4Vu7Y8mgtjfccOA-tNJkFlObbwhuJJ9YiR_TJ8gLI2LjeJNOP6eng_MnHVVmLOsLPqqHUl4Fj1Ms11qHbSCogxR6Su2W7k0-xza_Ygy0IqV-xmubP3gUG0fPHWDewcAZuctdsIKmckqm9wdnehbp56566CVFu-qRbfpGexsrN3B_8a-Pey3gNsuQcNpS7IDoE-NkDtUvqDY3jiJ7xlfM1DDSFtRe977T_G2J04PgJD2vpTC-tfBQRWvio2tW5gOqaX7AYzlTTp38o144bL4bb92MZXHsIHFtusu4sLnh1iP8MJzT6PSEHYde0ZYfiK_UJJNaTRTE_BeEEf_omyB0y2sE8a9b2RcKeGDNDwK5O0gCjVmeVIz_fFcxKzyYHEAjqVK7i-_8kTYj3D3EixFrF2gRO-8DmnZ2SII3nT0cdOy3FVkSBG05FEOO2CQmOAXBo8dfiPc4xdzZsEEY-Ip_h94SB5qd7EFf0zFrC6VXrz9EZ9tF22tq"
+            />
+            <p class="form__button">
+              <button
+                type="submit"
+                class="hero__btn btn"
+                aria-label="Отправить заявку"
+              >
+                Отправить
+                <svg class="icon-hero">
+                  <use xlink:href="img/sprite.svg#arr-hero"></use>
+                </svg>
+              </button>
+            </p>
+          </form>
+        </div>
+      </div>
+      <div class="contacts__content-col contacts__content-col-right">
+        <p class="contacts__content-title">Впереди нас ждут крутые проекты</p>
+        <div class="contacts__content-wrap">
+          <p class="contacts__content-text">
+            <a
+              href="mailto:irina_pirogova86@mail.ru"
+              class="left__contacts-mail"
+            >
+              irina_pirogova86@mail.ru
+            </a>
+            <a href="tel:+79307184729" class="left__contacts-phone">
+              +7&nbsp;930-680-85-15
+            </a>
+          </p>
+          <ul class="contacts__list list-reset">
+            <li class="contacts__item">
+              <a href="index.html#projects-section" class="contacts__link"
+                >Проекты</a
+              >
+            </li>
+            <li class="contacts__item">
+              <a href="index.html#task-section" class="contacts__link"
+                >Услуги</a
+              >
+            </li>
+            <li class="contacts__item">
+              <a href="index.html#work-section" class="contacts__link"
+                >Наш подход</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="contacts__content-we">
+          <p class="contacts__content-we-title">создаем лучшее вместе</p>
+          <div class="contacts__logo">
+            <img src="img/logo.jpg" alt="Лого" />семейная дизайн-студия
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__container-item">СЕМЕЙНАЯ ДИЗАЙН-СТУДИЯ, 2021</div>
+    <div class="footer__container-item">
+      <a href="privacy-policy.html" class="footer__container-item-link"
+        >ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</a
+      >
+    </div>
+  </div>
+</footer>
+<div class="cookies-banner" id="cookiesBanner">
+  <div class="cookies-content">
+    <p class="cookies-text">
+      Мы используем файлы cookie для улучшения работы сайта. Продолжая
+      использование сайта, вы соглашаетесь с
+      <a href="privacy-policy.html" class="cookies-link"
+        >Политикой конфиденциальности</a
+      >
+    </p>
+    <button class="cookies-btn btn" id="acceptCookies">Принять</button>
+  </div>
+</div>
+<div class="go-top">
+  <div class="tasks-grid-bottom-item-round go-top-wrap">
+    <svg class="icon">
+      <use xlink:href="img/sprite.svg#go-top"></use>
+    </svg>
+  </div>
+</div>
